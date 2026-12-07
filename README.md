@@ -373,6 +373,11 @@ increase(watchfor_exporter_poll_errors_total[1h]) > 0
 ready-made dashboard for these metrics. It works with direct scraping and
 through the exporter (with or without the `organization` label).
 
+It is also published on grafana.com as
+[WatchFor Overview (ID 25849)](https://grafana.com/grafana/dashboards/25849-watchfor-overview/):
+in Grafana open **Dashboards → New → Import**, enter `25849` and pick your
+Prometheus data source.
+
 ![WatchFor Overview dashboard in Grafana](docs/dashboard.png)
 
 - **Fleet at a glance:** health score, monitors by status, open incidents,
