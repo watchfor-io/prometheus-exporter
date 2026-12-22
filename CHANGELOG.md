@@ -2,6 +2,16 @@
 
 Releases are tagged `vX.Y.Z`. Dates are the day the tag was pushed.
 
+## 0.1.5 — 2026-12-22
+
+- **Built with Go 1.27.5.** It fixes four known vulnerabilities in the parts
+  of Go's standard library the exporter uses to read the WatchFor API and to
+  serve `/metrics` (GO-2026-7038, GO-2026-7049, GO-2026-7051, GO-2026-7052),
+  so every binary and image needs a rebuild; nothing else changes in
+  behaviour.
+- Runtime image: distroless `static-debian13:nonroot` refreshed to the
+  current digest.
+
 ## 0.1.4 — 2026-11-21
 
 - Dependencies: `prometheus/common` 0.74.0, `prometheus/procfs` 0.23.0,
